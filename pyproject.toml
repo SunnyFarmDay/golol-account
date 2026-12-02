@@ -1,8 +1,10 @@
 [project]
 name = "riot-login"
 version = "0.1.0"
-description = "Multi-profile Riot Client auto-login via Windows UI Automation"
+description = "golol — multi-profile Riot Client auto-login for League of Legends (Windows)"
 readme = "README.md"
+license = "MIT"
+authors = [{ name = "SunnyFarmDay" }]
 requires-python = ">=3.11"
 dependencies = [
     "customtkinter>=6.0.0",

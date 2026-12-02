@@ -1,10 +1,15 @@
 # golol (Riot Login)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/SunnyFarmDay/golol)](https://github.com/SunnyFarmDay/golol/releases)
+
 Multi-profile Riot Client auto-login for League of Legends on **Windows 10/11 (x64)**.
 
 Pick a profile → force-close Riot/League → launch the client → autofill login → click **Play**.
 
 Passwords are stored in **Windows Credential Manager**. Profile settings live in `%APPDATA%\riot-login\config.json`.
+
+**License:** [MIT](LICENSE) — free to use, modify, and distribute commercially (including ads / monetization later).
 
 ## Download (end users)
 
@@ -33,9 +38,9 @@ Push a version tag to build and attach `golol-windows-x64.zip` to a GitHub Relea
 ```powershell
 git add .
 git commit -m "Prepare release"
-git tag v0.1.0
-git push origin master
-git push origin v0.1.0
+git tag v0.1.1
+git push origin main
+git push origin v0.1.1
 ```
 
 CI (`.github/workflows/release.yml`) runs on `windows-latest`, builds with PyInstaller, and publishes the zip on tags matching `v*`. You can also run **Actions → Release → Run workflow** manually.
@@ -59,3 +64,7 @@ uv run riot-login
 
 - Default launch args: `--launch-product=league_of_legends --launch-patchline=live`
 - Launch diagnostics: `%APPDATA%\riot-login\launch.log`
+
+## License
+
+[MIT](LICENSE) © 2026 SunnyFarmDay. You may use, sell, and monetize (including ads) under the MIT terms.
