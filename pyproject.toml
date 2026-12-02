@@ -1,0 +1,41 @@
+[project]
+name = "riot-login"
+version = "0.1.0"
+description = "Multi-profile Riot Client auto-login via Windows UI Automation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "customtkinter>=6.0.0",
+    "keyring>=25.7.0",
+    "pillow>=13.0.0",
+    "psutil>=7.2.2",
+    "uiautomation>=2.0.29",
+]
+
+[project.scripts]
+riot-login = "riot_login.app:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/riot_login"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/riot_login/assets" = "riot_login/assets"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.6",
+]
+build = [
+    "pyinstaller>=6.14.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
