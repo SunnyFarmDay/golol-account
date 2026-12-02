@@ -1,6 +1,6 @@
 # golol (Riot Login)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: Non-Commercial](https://img.shields.io/badge/License-Non--Commercial-orange.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/SunnyFarmDay/golol)](https://github.com/SunnyFarmDay/golol/releases)
 
 Multi-profile Riot Client auto-login for League of Legends on **Windows 10/11 (x64)**.
@@ -9,7 +9,7 @@ Pick a profile → force-close Riot/League → launch the client → autofill lo
 
 Passwords are stored in **Windows Credential Manager**. Profile settings live in `%APPDATA%\riot-login\config.json`.
 
-**License:** [MIT](LICENSE) — free to use, modify, and distribute commercially (including ads / monetization later).
+**License:** free for personal use. Commercial use, ads, and monetization are reserved for SunnyFarmDay — see [LICENSE](LICENSE).
 
 ## Download (end users)
 
@@ -67,4 +67,8 @@ uv run riot-login
 
 ## License
 
-[MIT](LICENSE) © 2026 SunnyFarmDay. You may use, sell, and monetize (including ads) under the MIT terms.
+[golol Non-Commercial License](LICENSE) © 2026 SunnyFarmDay.
+
+- Personal / non-commercial use: allowed  
+- Selling, ads, or other monetization by others: **not allowed**  
+- Commercial rights (including future ads) are reserved for SunnyFarmDay

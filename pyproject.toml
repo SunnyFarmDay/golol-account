@@ -3,7 +3,7 @@ name = "riot-login"
 version = "0.1.0"
 description = "golol — multi-profile Riot Client auto-login for League of Legends (Windows)"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-golol-non-commercial"
 authors = [{ name = "SunnyFarmDay" }]
 requires-python = ">=3.11"
 dependencies = [
